@@ -6,13 +6,7 @@ This repository has the calculation for six regions of Saudi Arabia and two turb
 
 This is the whole idea, with the numbers of one year in region 1 and the smaller turbine:
 
-```mermaid
-flowchart LR
-    A["<b>Wind</b><br>4.3 to 6.2 m/s,<br>depending on the month"] --> B["<b>Turbine</b>, 600 kW<br>gives 452,817 kWh"]
-    B -- "313,465 kWh" --> C["<b>Electrolyzer</b>, 39 kW<br>needs 50 kWh<br>per kilogram"]
-    C --> D["<b>6,269 kg of hydrogen</b><br>at 7.21 USD<br>per kilogram"]
-    B -- "139,352 kWh<br>left over" --> E["<b>Sold to the grid</b><br>at 0.03 USD per kWh"]
-```
+![The wind moves a turbine that gives 452,817 kWh. The electrolyzer takes 313,465 of them and makes 6,269 kg of hydrogen at 7.21 USD per kilogram. The other 139,352 kWh are sold to the grid](tutorials/images/whole_idea.svg)
 
 ## Learn how it works
 

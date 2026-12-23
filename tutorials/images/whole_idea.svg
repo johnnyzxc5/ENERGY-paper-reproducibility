@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="t d">
+<title id="t">From wind to hydrogen in region 1 with the smaller turbine</title>
+<desc id="d">The wind moves a turbine that gives 452,817 kWh in a year. The electrolyzer takes 313,465 kWh and makes 6,269 kg of hydrogen at 7.21 USD per kilogram. The other 139,352 kWh are sold to the grid at 0.03 USD per kWh.</desc>
+<rect width="900" height="248" rx="12" fill="#ffffff"/>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="16" y="78" width="178" height="92" rx="10" fill="#eef4fb" stroke="#257de0" stroke-width="1.5"/>
+<text x="105" y="108" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">Wind</text>
+<text x="105" y="132" text-anchor="middle" font-size="14" fill="#57606a">4.3 to 6.2 m/s,</text>
+<text x="105" y="153" text-anchor="middle" font-size="14" fill="#57606a">depending on the month</text>
+<rect x="226" y="78" width="150" height="92" rx="10" fill="#eef4fb" stroke="#257de0" stroke-width="1.5"/>
+<text x="301" y="108" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">Turbine, 600 kW</text>
+<text x="301" y="132" text-anchor="middle" font-size="14" fill="#57606a">gives 452,817 kWh</text>
+<text x="301" y="153" text-anchor="middle" font-size="14" fill="#57606a">in a year</text>
+<rect x="486" y="16" width="170" height="92" rx="10" fill="#eef4fb" stroke="#257de0" stroke-width="1.5"/>
+<text x="571" y="46" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">Electrolyzer, 39 kW</text>
+<text x="571" y="70" text-anchor="middle" font-size="14" fill="#57606a">needs 50 kWh</text>
+<text x="571" y="91" text-anchor="middle" font-size="14" fill="#57606a">per kilogram</text>
+<rect x="700" y="16" width="184" height="92" rx="10" fill="#dcebfc" stroke="#257de0" stroke-width="1.5"/>
+<text x="792" y="46" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">6,269 kg of hydrogen</text>
+<text x="792" y="70" text-anchor="middle" font-size="14" fill="#57606a">at 7.21 USD</text>
+<text x="792" y="91" text-anchor="middle" font-size="14" fill="#57606a">per kilogram</text>
+<rect x="486" y="140" width="170" height="92" rx="10" fill="#eef4fb" stroke="#257de0" stroke-width="1.5"/>
+<text x="571" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="#1f2328">Sold to the grid</text>
+<text x="571" y="194" text-anchor="middle" font-size="14" fill="#57606a">at 0.03 USD</text>
+<text x="571" y="215" text-anchor="middle" font-size="14" fill="#57606a">per kWh</text>
+<path d="M197 124 H210 V124 H216" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M223 124 l-9 -5 v10 z" fill="#8c959f"/>
+<path d="M379 124 H431 V62 H476" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M483 62 l-9 -5 v10 z" fill="#8c959f"/>
+<path d="M379 124 H431 V186 H476" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M483 186 l-9 -5 v10 z" fill="#8c959f"/>
+<path d="M659 62 H678 V62 H690" fill="none" stroke="#8c959f" stroke-width="2"/>
+<path d="M697 62 l-9 -5 v10 z" fill="#8c959f"/>
+<text x="424" y="38" text-anchor="middle" font-size="13" fill="#57606a">313,465 kWh</text>
+<text x="424" y="206" text-anchor="middle" font-size="13" fill="#57606a">139,352 kWh</text>
+<text x="424" y="223" text-anchor="middle" font-size="13" fill="#57606a">left over</text>
+</g>
+</svg>
